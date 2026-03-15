@@ -1,0 +1,72 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribuição / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testes / cobertura
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Ambiente virtual
+# =========================
+venv/
+.venv/
+env/
+ENV/
+venvStreamlitEmpresarial/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+testes.ipynb
+
+# =========================
+# Pastas locais do projeto
+# =========================
+code_snaps/
+pasta_transferencia/
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/secrets.toml
+.streamlit/*.log
+
+# =========================
+# Segredos / configuração local
+# =========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# =========================
+# Sistema operacional / editor
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# =========================
+# Logs e temporários
+# =========================
+*.log
+tmp/
+temp/
